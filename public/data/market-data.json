@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T01:29:35.034114+00:00",
+  "generated_at": "2026-11-28T23:44:56.376750+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -53398,7 +53398,7 @@
       "id": "selic",
       "instrument": "Meta Selic",
       "latest": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "value": 13.75
       },
       "license": "ODbL-1.0",
@@ -53406,10 +53406,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Selic meta",
       "points": [
-        {
-          "date": "2021-11-27",
-          "value": 7.75
-        },
         {
           "date": "2021-11-28",
           "value": 7.75
@@ -60713,6 +60709,10 @@
         {
           "date": "2026-11-27",
           "value": 13.75
+        },
+        {
+          "date": "2026-11-28",
+          "value": 13.75
         }
       ],
       "provider": "bcb",
@@ -60722,12 +60722,12 @@
       "source_url": "https://dadosabertos.bcb.gov.br/",
       "status": "ok",
       "symbol": "432",
-      "synced_at": "2026-11-27T16:49:18.197851+00:00",
+      "synced_at": "2026-11-28T23:44:56.376750+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-11-27",
-      "window_start": "2021-11-27"
+      "window_end": "2026-11-28",
+      "window_start": "2021-11-28"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -60768,7 +60768,7 @@
       "id": "ecb",
       "instrument": "Taxa da facilidade permanente de depósito",
       "latest": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "value": 2.5
       },
       "license": "ECB reuse with attribution",
@@ -101548,6 +101548,10 @@
         {
           "date": "2026-11-27",
           "value": 2.5
+        },
+        {
+          "date": "2026-11-28",
+          "value": 2.5
         }
       ],
       "provider": "ecb",
@@ -101557,11 +101561,11 @@
       "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
       "status": "ok",
       "symbol": "FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "synced_at": "2026-11-27T16:49:18.197851+00:00",
+      "synced_at": "2026-11-28T23:44:56.376750+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-11-27",
+      "window_end": "2026-11-28",
       "window_start": "1999-01-01"
     },
     {
