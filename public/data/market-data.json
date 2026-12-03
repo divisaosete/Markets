@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:00:23.231088+00:00",
+  "generated_at": "2026-12-03T07:48:03.105390+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -1526,18 +1526,14 @@
       "id": "usdbrl",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 5.5566
+        "date": "2026-12-02",
+        "value": 5.5928
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/BRL",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 5.6385
-        },
         {
           "date": "2021-12-03",
           "value": 5.6405
@@ -6653,6 +6649,10 @@
         {
           "date": "2026-12-01",
           "value": 5.5566
+        },
+        {
+          "date": "2026-12-02",
+          "value": 5.5928
         }
       ],
       "provider": "fx",
@@ -6662,12 +6662,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/BRL",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "BRL",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -6680,18 +6680,14 @@
       "id": "eurbrl",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 6.0606
+        "date": "2026-12-02",
+        "value": 6.0715
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "EUR/BRL",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 6.3935
-        },
         {
           "date": "2021-12-03",
           "value": 6.3687
@@ -11807,6 +11803,10 @@
         {
           "date": "2026-12-01",
           "value": 6.0606
+        },
+        {
+          "date": "2026-12-02",
+          "value": 6.0715
         }
       ],
       "provider": "fx",
@@ -11816,12 +11816,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "EUR/BRL",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "BRL",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -11834,18 +11834,14 @@
       "id": "eurusd",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 1.0907
+        "date": "2026-12-02",
+        "value": 1.0856
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "EUR/USD",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 1.1339
-        },
         {
           "date": "2021-12-03",
           "value": 1.1291
@@ -16961,6 +16957,10 @@
         {
           "date": "2026-12-01",
           "value": 1.0907
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1.0856
         }
       ],
       "provider": "fx",
@@ -16970,12 +16970,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "EUR/USD",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -16988,18 +16988,14 @@
       "id": "gbpusd",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 1.3056
+        "date": "2026-12-02",
+        "value": 1.3019
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "GBP/USD",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 1.3319
-        },
         {
           "date": "2021-12-03",
           "value": 1.3276
@@ -22115,6 +22111,10 @@
         {
           "date": "2026-12-01",
           "value": 1.3056
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1.3019
         }
       ],
       "provider": "fx",
@@ -22124,12 +22124,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "GBP/USD",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -22142,18 +22142,14 @@
       "id": "usdjpy",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 159.87
+        "date": "2026-12-02",
+        "value": 161.36
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/JPY",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 112.83
-        },
         {
           "date": "2021-12-03",
           "value": 113.34
@@ -27269,6 +27265,10 @@
         {
           "date": "2026-12-01",
           "value": 159.87
+        },
+        {
+          "date": "2026-12-02",
+          "value": 161.36
         }
       ],
       "provider": "fx",
@@ -27278,12 +27278,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/JPY",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "JPY",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -27296,18 +27296,14 @@
       "id": "usdcny",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 6.6646
+        "date": "2026-12-02",
+        "value": 6.6605
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/CNY",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 6.376
-        },
         {
           "date": "2021-12-03",
           "value": 6.371
@@ -32423,6 +32419,10 @@
         {
           "date": "2026-12-01",
           "value": 6.6646
+        },
+        {
+          "date": "2026-12-02",
+          "value": 6.6605
         }
       ],
       "provider": "fx",
@@ -32432,12 +32432,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CNY",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CNY",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -32450,18 +32450,14 @@
       "id": "usdchf",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 0.84285
+        "date": "2026-12-02",
+        "value": 0.84958
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/CHF",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 0.91842
-        },
         {
           "date": "2021-12-03",
           "value": 0.91994
@@ -37577,6 +37573,10 @@
         {
           "date": "2026-12-01",
           "value": 0.84285
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.84958
         }
       ],
       "provider": "fx",
@@ -37586,12 +37586,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CHF",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CHF",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -37604,18 +37604,14 @@
       "id": "audusd",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 0.66494
+        "date": "2026-12-02",
+        "value": 0.66252
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "AUD/USD",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 0.7098
-        },
         {
           "date": "2021-12-03",
           "value": 0.70573
@@ -42731,6 +42727,10 @@
         {
           "date": "2026-12-01",
           "value": 0.66494
+        },
+        {
+          "date": "2026-12-02",
+          "value": 0.66252
         }
       ],
       "provider": "fx",
@@ -42740,12 +42740,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "AUD/USD",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -42758,7 +42758,7 @@
       "id": "usdcad",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
+        "date": "2026-12-02",
         "value": 1.4257
       },
       "license": "ECB reuse with attribution",
@@ -42766,10 +42766,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/CAD",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 1.2811
-        },
         {
           "date": "2021-12-03",
           "value": 1.2816
@@ -47885,6 +47881,10 @@
         {
           "date": "2026-12-01",
           "value": 1.4257
+        },
+        {
+          "date": "2026-12-02",
+          "value": 1.4257
         }
       ],
       "provider": "fx",
@@ -47894,12 +47894,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CAD",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CAD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -47912,18 +47912,14 @@
       "id": "usdmxn",
       "instrument": "",
       "latest": {
-        "date": "2026-12-01",
-        "value": 19.5819
+        "date": "2026-12-02",
+        "value": 19.6101
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/MXN",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 21.339
-        },
         {
           "date": "2021-12-03",
           "value": 21.242
@@ -53039,6 +53035,10 @@
         {
           "date": "2026-12-01",
           "value": 19.5819
+        },
+        {
+          "date": "2026-12-02",
+          "value": 19.6101
         }
       ],
       "provider": "fx",
@@ -53048,12 +53048,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/MXN",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "MXN",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -53323,7 +53323,7 @@
       },
       "license": "ODbL-1.0",
       "license_url": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "Selic meta",
       "points": [
         {
@@ -60636,11 +60636,11 @@
         }
       ],
       "provider": "bcb",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "",
       "source": "Banco Central do Brasil · SGS",
       "source_url": "https://dadosabertos.bcb.gov.br/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "432",
       "synced_at": "2026-12-02T03:00:23.231088+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -60688,7 +60688,7 @@
       "id": "ecb",
       "instrument": "Taxa da facilidade permanente de depósito",
       "latest": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "value": 2.5
       },
       "license": "ECB reuse with attribution",
@@ -101488,6 +101488,10 @@
         {
           "date": "2026-12-02",
           "value": 2.5
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2.5
         }
       ],
       "provider": "ecb",
@@ -101497,11 +101501,11 @@
       "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
       "status": "ok",
       "symbol": "FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
+      "window_end": "2026-12-03",
       "window_start": "1999-01-01"
     },
     {
@@ -101599,7 +101603,7 @@
       "id": "boc",
       "instrument": "Target for the overnight rate",
       "latest": {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "value": 2.5
       },
       "license": "Bank of Canada reproduction terms",
@@ -101607,10 +101611,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Bank of Canada",
       "points": [
-        {
-          "date": "2021-12-02",
-          "value": 0.25
-        },
         {
           "date": "2021-12-03",
           "value": 0.25
@@ -106770,6 +106770,10 @@
         {
           "date": "2026-11-30",
           "value": 2.5
+        },
+        {
+          "date": "2026-12-01",
+          "value": 2.5
         }
       ],
       "provider": "boc",
@@ -106779,12 +106783,12 @@
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
       "status": "ok",
       "symbol": "V39079",
-      "synced_at": "2026-12-02T03:00:23.231088+00:00",
+      "synced_at": "2026-12-03T07:48:03.105390+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-02",
-      "window_start": "2021-12-02"
+      "window_end": "2026-12-03",
+      "window_start": "2021-12-03"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
