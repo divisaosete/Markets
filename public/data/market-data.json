@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:22:42.290514+00:00",
+  "generated_at": "2026-12-12T09:44:38.476358+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -53398,7 +53398,7 @@
       "id": "selic",
       "instrument": "Meta Selic",
       "latest": {
-        "date": "2026-12-10",
+        "date": "2026-12-12",
         "value": 13.75
       },
       "license": "ODbL-1.0",
@@ -53406,14 +53406,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Selic meta",
       "points": [
-        {
-          "date": "2021-12-10",
-          "value": 9.25
-        },
-        {
-          "date": "2021-12-11",
-          "value": 9.25
-        },
         {
           "date": "2021-12-12",
           "value": 9.25
@@ -60713,6 +60705,14 @@
         {
           "date": "2026-12-10",
           "value": 13.75
+        },
+        {
+          "date": "2026-12-11",
+          "value": 13.75
+        },
+        {
+          "date": "2026-12-12",
+          "value": 13.75
         }
       ],
       "provider": "bcb",
@@ -60722,12 +60722,12 @@
       "source_url": "https://dadosabertos.bcb.gov.br/",
       "status": "ok",
       "symbol": "432",
-      "synced_at": "2026-12-10T23:04:34.133824+00:00",
+      "synced_at": "2026-12-12T09:44:38.476358+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-12-10",
-      "window_start": "2021-12-10"
+      "window_end": "2026-12-12",
+      "window_start": "2021-12-12"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -60768,7 +60768,7 @@
       "id": "ecb",
       "instrument": "Taxa da facilidade permanente de depósito",
       "latest": {
-        "date": "2026-12-10",
+        "date": "2026-12-12",
         "value": 2.5
       },
       "license": "ECB reuse with attribution",
@@ -101600,6 +101600,14 @@
         {
           "date": "2026-12-10",
           "value": 2.5
+        },
+        {
+          "date": "2026-12-11",
+          "value": 2.5
+        },
+        {
+          "date": "2026-12-12",
+          "value": 2.5
         }
       ],
       "provider": "ecb",
@@ -101609,11 +101617,11 @@
       "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
       "status": "ok",
       "symbol": "FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "synced_at": "2026-12-10T23:04:34.133824+00:00",
+      "synced_at": "2026-12-12T09:44:38.476358+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-12-10",
+      "window_end": "2026-12-12",
       "window_start": "1999-01-01"
     },
     {
@@ -101711,18 +101719,14 @@
       "id": "boc",
       "instrument": "Target for the overnight rate",
       "latest": {
-        "date": "2026-12-09",
-        "value": 2.5
+        "date": "2026-12-10",
+        "value": 2.75
       },
       "license": "Bank of Canada reproduction terms",
       "license_url": "https://www.bankofcanada.ca/terms/",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Bank of Canada",
       "points": [
-        {
-          "date": "2021-12-10",
-          "value": 0.25
-        },
         {
           "date": "2021-12-13",
           "value": 0.25
@@ -106886,6 +106890,10 @@
         {
           "date": "2026-12-09",
           "value": 2.5
+        },
+        {
+          "date": "2026-12-10",
+          "value": 2.75
         }
       ],
       "provider": "boc",
@@ -106895,12 +106903,12 @@
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
       "status": "ok",
       "symbol": "V39079",
-      "synced_at": "2026-12-10T23:04:34.133824+00:00",
+      "synced_at": "2026-12-12T09:44:38.476358+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-10",
-      "window_start": "2021-12-10"
+      "window_end": "2026-12-12",
+      "window_start": "2021-12-12"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -112205,8 +112213,8 @@
       "id": "yield-Estados Unidos-2",
       "instrument": "",
       "latest": {
-        "date": "2026-12-10",
-        "value": 4.78
+        "date": "2026-12-11",
+        "value": 4.74
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
@@ -117204,6 +117212,10 @@
         {
           "date": "2026-12-10",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.74
         }
       ],
       "provider": "treasury",
@@ -117213,12 +117225,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_2YEAR",
-      "synced_at": "2026-12-11T15:22:42.290514+00:00",
+      "synced_at": "2026-12-12T09:44:38.476358+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-11",
-      "window_start": "2021-12-11"
+      "window_end": "2026-12-12",
+      "window_start": "2021-12-12"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -117231,8 +117243,8 @@
       "id": "yield-Estados Unidos-5",
       "instrument": "",
       "latest": {
-        "date": "2026-12-10",
-        "value": 4.78
+        "date": "2026-12-11",
+        "value": 4.73
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
@@ -122230,6 +122242,10 @@
         {
           "date": "2026-12-10",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.73
         }
       ],
       "provider": "treasury",
@@ -122239,12 +122255,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_5YEAR",
-      "synced_at": "2026-12-11T15:22:42.290514+00:00",
+      "synced_at": "2026-12-12T09:44:38.476358+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-11",
-      "window_start": "2021-12-11"
+      "window_end": "2026-12-12",
+      "window_start": "2021-12-12"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -122257,8 +122273,8 @@
       "id": "yield-Estados Unidos-10",
       "instrument": "",
       "latest": {
-        "date": "2026-12-10",
-        "value": 4.93
+        "date": "2026-12-11",
+        "value": 4.88
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
@@ -127256,6 +127272,10 @@
         {
           "date": "2026-12-10",
           "value": 4.93
+        },
+        {
+          "date": "2026-12-11",
+          "value": 4.88
         }
       ],
       "provider": "treasury",
@@ -127265,12 +127285,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_10YEAR",
-      "synced_at": "2026-12-11T15:22:42.290514+00:00",
+      "synced_at": "2026-12-12T09:44:38.476358+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-11",
-      "window_start": "2021-12-11"
+      "window_end": "2026-12-12",
+      "window_start": "2021-12-12"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -127283,8 +127303,8 @@
       "id": "yield-Estados Unidos-30",
       "instrument": "",
       "latest": {
-        "date": "2026-12-10",
-        "value": 5.3
+        "date": "2026-12-11",
+        "value": 5.26
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
@@ -132282,6 +132302,10 @@
         {
           "date": "2026-12-10",
           "value": 5.3
+        },
+        {
+          "date": "2026-12-11",
+          "value": 5.26
         }
       ],
       "provider": "treasury",
@@ -132291,12 +132315,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_30YEAR",
-      "synced_at": "2026-12-11T15:22:42.290514+00:00",
+      "synced_at": "2026-12-12T09:44:38.476358+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-11",
-      "window_start": "2021-12-11"
+      "window_end": "2026-12-12",
+      "window_start": "2021-12-12"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
