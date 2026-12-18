@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:14:34.506842+00:00",
+  "generated_at": "2026-12-18T05:36:38.376454+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -112202,10 +112202,6 @@
       "name": "Estados Unidos · 2 anos",
       "points": [
         {
-          "date": "2021-12-17",
-          "value": 0.66
-        },
-        {
           "date": "2021-12-20",
           "value": 0.65
         },
@@ -117205,12 +117201,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_2YEAR",
-      "synced_at": "2026-12-17T22:14:34.506842+00:00",
+      "synced_at": "2026-12-18T05:36:38.376454+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-17",
-      "window_start": "2021-12-17"
+      "window_end": "2026-12-18",
+      "window_start": "2021-12-18"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -117231,10 +117227,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Estados Unidos · 5 anos",
       "points": [
-        {
-          "date": "2021-12-17",
-          "value": 1.18
-        },
         {
           "date": "2021-12-20",
           "value": 1.17
@@ -122235,12 +122227,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_5YEAR",
-      "synced_at": "2026-12-17T22:14:34.506842+00:00",
+      "synced_at": "2026-12-18T05:36:38.376454+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-17",
-      "window_start": "2021-12-17"
+      "window_end": "2026-12-18",
+      "window_start": "2021-12-18"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -122261,10 +122253,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Estados Unidos · 10 anos",
       "points": [
-        {
-          "date": "2021-12-17",
-          "value": 1.41
-        },
         {
           "date": "2021-12-20",
           "value": 1.43
@@ -127265,12 +127253,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_10YEAR",
-      "synced_at": "2026-12-17T22:14:34.506842+00:00",
+      "synced_at": "2026-12-18T05:36:38.376454+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-17",
-      "window_start": "2021-12-17"
+      "window_end": "2026-12-18",
+      "window_start": "2021-12-18"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -127291,10 +127279,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Estados Unidos · 30 anos",
       "points": [
-        {
-          "date": "2021-12-17",
-          "value": 1.82
-        },
         {
           "date": "2021-12-20",
           "value": 1.85
@@ -132295,12 +132279,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_30YEAR",
-      "synced_at": "2026-12-17T22:14:34.506842+00:00",
+      "synced_at": "2026-12-18T05:36:38.376454+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-17",
-      "window_start": "2021-12-17"
+      "window_end": "2026-12-18",
+      "window_start": "2021-12-18"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
