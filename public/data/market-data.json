@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:36:38.376454+00:00",
+  "generated_at": "2026-12-18T22:09:51.192178+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -1531,7 +1531,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "USD/BRL",
       "points": [
         {
@@ -6660,11 +6660,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "USD/BRL",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -6689,7 +6689,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "EUR/BRL",
       "points": [
         {
@@ -11818,11 +11818,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "EUR/BRL",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -11847,7 +11847,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "EUR/USD",
       "points": [
         {
@@ -16976,11 +16976,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "EUR/USD",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -17005,7 +17005,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "GBP/USD",
       "points": [
         {
@@ -22134,11 +22134,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "GBP/USD",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -22163,7 +22163,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "USD/JPY",
       "points": [
         {
@@ -27292,11 +27292,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "USD/JPY",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -27321,7 +27321,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "USD/CNY",
       "points": [
         {
@@ -32450,11 +32450,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "USD/CNY",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -32479,7 +32479,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "USD/CHF",
       "points": [
         {
@@ -37608,11 +37608,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "USD/CHF",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -37637,7 +37637,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "AUD/USD",
       "points": [
         {
@@ -42766,11 +42766,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "AUD/USD",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -42795,7 +42795,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "USD/CAD",
       "points": [
         {
@@ -47924,11 +47924,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "USD/CAD",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -47953,7 +47953,7 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "USD/MXN",
       "points": [
         {
@@ -53082,11 +53082,11 @@
         }
       ],
       "provider": "fx",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "ok",
+      "status": "stale",
       "symbol": "USD/MXN",
       "synced_at": "2026-12-17T22:14:34.506842+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -112193,7 +112193,7 @@
       "id": "yield-Estados Unidos-2",
       "instrument": "",
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 4.81
       },
       "license": "US government data; attribution",
@@ -117192,6 +117192,10 @@
         {
           "date": "2026-12-17",
           "value": 4.81
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.81
         }
       ],
       "provider": "treasury",
@@ -117201,7 +117205,7 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_2YEAR",
-      "synced_at": "2026-12-18T05:36:38.376454+00:00",
+      "synced_at": "2026-12-18T22:09:51.192178+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
@@ -117219,7 +117223,7 @@
       "id": "yield-Estados Unidos-5",
       "instrument": "",
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 4.82
       },
       "license": "US government data; attribution",
@@ -122218,6 +122222,10 @@
         {
           "date": "2026-12-17",
           "value": 4.82
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.82
         }
       ],
       "provider": "treasury",
@@ -122227,7 +122235,7 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_5YEAR",
-      "synced_at": "2026-12-18T05:36:38.376454+00:00",
+      "synced_at": "2026-12-18T22:09:51.192178+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
@@ -122245,8 +122253,8 @@
       "id": "yield-Estados Unidos-10",
       "instrument": "",
       "latest": {
-        "date": "2026-12-17",
-        "value": 4.99
+        "date": "2026-12-18",
+        "value": 4.98
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
@@ -127244,6 +127252,10 @@
         {
           "date": "2026-12-17",
           "value": 4.99
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.98
         }
       ],
       "provider": "treasury",
@@ -127253,7 +127265,7 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_10YEAR",
-      "synced_at": "2026-12-18T05:36:38.376454+00:00",
+      "synced_at": "2026-12-18T22:09:51.192178+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
@@ -127271,8 +127283,8 @@
       "id": "yield-Estados Unidos-30",
       "instrument": "",
       "latest": {
-        "date": "2026-12-17",
-        "value": 5.38
+        "date": "2026-12-18",
+        "value": 5.37
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
@@ -132270,6 +132282,10 @@
         {
           "date": "2026-12-17",
           "value": 5.38
+        },
+        {
+          "date": "2026-12-18",
+          "value": 5.37
         }
       ],
       "provider": "treasury",
@@ -132279,7 +132295,7 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_30YEAR",
-      "synced_at": "2026-12-18T05:36:38.376454+00:00",
+      "synced_at": "2026-12-18T22:09:51.192178+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
