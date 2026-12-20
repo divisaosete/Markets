@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:17:14.650753+00:00",
+  "generated_at": "2026-12-20T12:36:16.670198+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -53358,26 +53358,14 @@
       "id": "selic",
       "instrument": "Meta Selic",
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-20",
         "value": 13.75
       },
       "license": "ODbL-1.0",
       "license_url": "https://dadosabertos.bcb.gov.br/dataset/432-taxa-de-juros---meta-selic-definida-pelo-copom",
-      "message": "Último histórico válido preservado após falha da fonte.",
+      "message": "Referência publicada; não é preço em tempo real.",
       "name": "Selic meta",
       "points": [
-        {
-          "date": "2021-12-17",
-          "value": 9.25
-        },
-        {
-          "date": "2021-12-18",
-          "value": 9.25
-        },
-        {
-          "date": "2021-12-19",
-          "value": 9.25
-        },
         {
           "date": "2021-12-20",
           "value": 9.25
@@ -60673,21 +60661,33 @@
         {
           "date": "2026-12-17",
           "value": 13.75
+        },
+        {
+          "date": "2026-12-18",
+          "value": 13.75
+        },
+        {
+          "date": "2026-12-19",
+          "value": 13.75
+        },
+        {
+          "date": "2026-12-20",
+          "value": 13.75
         }
       ],
       "provider": "bcb",
-      "reason": "cached_after_failure",
+      "reason": "available",
       "reference": "",
       "source": "Banco Central do Brasil · SGS",
       "source_url": "https://dadosabertos.bcb.gov.br/",
-      "status": "stale",
+      "status": "ok",
       "symbol": "432",
-      "synced_at": "2026-12-17T22:14:34.506842+00:00",
+      "synced_at": "2026-12-20T12:36:16.670198+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-12-17",
-      "window_start": "2021-12-17"
+      "window_end": "2026-12-20",
+      "window_start": "2021-12-20"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -60734,7 +60734,7 @@
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
       "max_age_days": 36525,
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "BCE",
       "points": [
         {
@@ -101599,11 +101599,11 @@
         }
       ],
       "provider": "ecb",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "policy_change",
       "source": "Banco Central Europeu · Data API",
       "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "status": "ok",
+      "status": "stale",
       "symbol": "FM.D.U2.EUR.4F.KR.DFR.LEV",
       "synced_at": "2026-12-19T05:27:01.982130+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
