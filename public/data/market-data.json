@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:52:53.973367+00:00",
+  "generated_at": "2026-12-21T15:45:46.790544+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -22147,13 +22147,9 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Último histórico válido preservado após falha da fonte.",
+      "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/JPY",
       "points": [
-        {
-          "date": "2021-12-20",
-          "value": 113.53
-        },
         {
           "date": "2021-12-21",
           "value": 113.71
@@ -27276,18 +27272,18 @@
         }
       ],
       "provider": "fx",
-      "reason": "cached_after_failure",
+      "reason": "available",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "stale",
+      "status": "ok",
       "symbol": "USD/JPY",
-      "synced_at": "2026-12-20T05:17:14.650753+00:00",
+      "synced_at": "2026-12-21T15:45:46.790544+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "JPY",
       "update_type": "daily_reference",
-      "window_end": "2026-12-20",
-      "window_start": "2021-12-20"
+      "window_end": "2026-12-21",
+      "window_start": "2021-12-21"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -53322,7 +53318,7 @@
       "id": "selic",
       "instrument": "Meta Selic",
       "latest": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "value": 13.75
       },
       "license": "ODbL-1.0",
@@ -53330,10 +53326,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Selic meta",
       "points": [
-        {
-          "date": "2021-12-20",
-          "value": 9.25
-        },
         {
           "date": "2021-12-21",
           "value": 9.25
@@ -60637,6 +60629,10 @@
         {
           "date": "2026-12-20",
           "value": 13.75
+        },
+        {
+          "date": "2026-12-21",
+          "value": 13.75
         }
       ],
       "provider": "bcb",
@@ -60646,12 +60642,12 @@
       "source_url": "https://dadosabertos.bcb.gov.br/",
       "status": "ok",
       "symbol": "432",
-      "synced_at": "2026-12-20T12:36:16.670198+00:00",
+      "synced_at": "2026-12-21T15:45:46.790544+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-12-20",
-      "window_start": "2021-12-20"
+      "window_end": "2026-12-21",
+      "window_start": "2021-12-21"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -101671,7 +101667,7 @@
       "id": "boc",
       "instrument": "Target for the overnight rate",
       "latest": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 2.75
       },
       "license": "Bank of Canada reproduction terms",
@@ -101679,10 +101675,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Bank of Canada",
       "points": [
-        {
-          "date": "2021-12-20",
-          "value": 0.25
-        },
         {
           "date": "2021-12-21",
           "value": 0.25
@@ -106846,6 +106838,10 @@
         {
           "date": "2026-12-17",
           "value": 2.75
+        },
+        {
+          "date": "2026-12-18",
+          "value": 2.75
         }
       ],
       "provider": "boc",
@@ -106855,12 +106851,12 @@
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
       "status": "ok",
       "symbol": "V39079",
-      "synced_at": "2026-12-19T05:27:01.982130+00:00",
+      "synced_at": "2026-12-21T15:45:46.790544+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-19",
-      "window_start": "2021-12-19"
+      "window_end": "2026-12-21",
+      "window_start": "2021-12-21"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
