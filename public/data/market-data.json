@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:14:29.573921+00:00",
+  "generated_at": "2026-12-23T14:00:15.755002+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -6685,13 +6685,9 @@
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
-      "message": "Último histórico válido preservado após falha da fonte.",
+      "message": "Referência publicada; não é preço em tempo real.",
       "name": "EUR/BRL",
       "points": [
-        {
-          "date": "2021-12-22",
-          "value": 6.4616
-        },
         {
           "date": "2021-12-23",
           "value": 6.4015
@@ -11814,18 +11810,18 @@
         }
       ],
       "provider": "fx",
-      "reason": "cached_after_failure",
+      "reason": "available",
       "reference": "Referência diária BCE; sem negociação intradiária",
       "source": "Frankfurter · BCE",
       "source_url": "https://frankfurter.dev/",
-      "status": "stale",
+      "status": "ok",
       "symbol": "EUR/BRL",
-      "synced_at": "2026-12-22T23:17:45.887884+00:00",
+      "synced_at": "2026-12-23T14:00:15.755002+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "BRL",
       "update_type": "daily_reference",
-      "window_end": "2026-12-22",
-      "window_start": "2021-12-22"
+      "window_end": "2026-12-23",
+      "window_start": "2021-12-23"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
