@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:22:44.423347+00:00",
+  "generated_at": "2026-12-29T20:08:18.596968+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -1526,8 +1526,8 @@
       "id": "usdbrl",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 5.6777
+        "date": "2026-12-29",
+        "value": 5.6804
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -6649,6 +6649,10 @@
         {
           "date": "2026-12-28",
           "value": 5.6777
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5.6804
         }
       ],
       "provider": "fx",
@@ -6658,7 +6662,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/BRL",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "BRL",
       "update_type": "daily_reference",
@@ -6676,8 +6680,8 @@
       "id": "eurbrl",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 6.0621
+        "date": "2026-12-29",
+        "value": 6.0564
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -11799,6 +11803,10 @@
         {
           "date": "2026-12-28",
           "value": 6.0621
+        },
+        {
+          "date": "2026-12-29",
+          "value": 6.0564
         }
       ],
       "provider": "fx",
@@ -11808,7 +11816,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "EUR/BRL",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "BRL",
       "update_type": "daily_reference",
@@ -11826,8 +11834,8 @@
       "id": "eurusd",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 1.0677
+        "date": "2026-12-29",
+        "value": 1.0662
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -16949,6 +16957,10 @@
         {
           "date": "2026-12-28",
           "value": 1.0677
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1.0662
         }
       ],
       "provider": "fx",
@@ -16958,7 +16970,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "EUR/USD",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
@@ -16976,8 +16988,8 @@
       "id": "gbpusd",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 1.2781
+        "date": "2026-12-29",
+        "value": 1.2782
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -22099,6 +22111,10 @@
         {
           "date": "2026-12-28",
           "value": 1.2781
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1.2782
         }
       ],
       "provider": "fx",
@@ -22108,7 +22124,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "GBP/USD",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
@@ -22126,8 +22142,8 @@
       "id": "usdjpy",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 162.57
+        "date": "2026-12-29",
+        "value": 162.79
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -27249,6 +27265,10 @@
         {
           "date": "2026-12-28",
           "value": 162.57
+        },
+        {
+          "date": "2026-12-29",
+          "value": 162.79
         }
       ],
       "provider": "fx",
@@ -27258,7 +27278,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/JPY",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "JPY",
       "update_type": "daily_reference",
@@ -27276,8 +27296,8 @@
       "id": "usdcny",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 6.6831
+        "date": "2026-12-29",
+        "value": 6.6726
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -32399,6 +32419,10 @@
         {
           "date": "2026-12-28",
           "value": 6.6831
+        },
+        {
+          "date": "2026-12-29",
+          "value": 6.6726
         }
       ],
       "provider": "fx",
@@ -32408,7 +32432,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CNY",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CNY",
       "update_type": "daily_reference",
@@ -32426,8 +32450,8 @@
       "id": "usdchf",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 0.86513
+        "date": "2026-12-29",
+        "value": 0.86682
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -37549,6 +37573,10 @@
         {
           "date": "2026-12-28",
           "value": 0.86513
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.86682
         }
       ],
       "provider": "fx",
@@ -37558,7 +37586,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CHF",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CHF",
       "update_type": "daily_reference",
@@ -37576,8 +37604,8 @@
       "id": "audusd",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 0.65009
+        "date": "2026-12-29",
+        "value": 0.65072
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -42699,6 +42727,10 @@
         {
           "date": "2026-12-28",
           "value": 0.65009
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.65072
         }
       ],
       "provider": "fx",
@@ -42708,7 +42740,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "AUD/USD",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
@@ -42726,8 +42758,8 @@
       "id": "usdcad",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 1.435
+        "date": "2026-12-29",
+        "value": 1.4384
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -47849,6 +47881,10 @@
         {
           "date": "2026-12-28",
           "value": 1.435
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1.4384
         }
       ],
       "provider": "fx",
@@ -47858,7 +47894,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CAD",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CAD",
       "update_type": "daily_reference",
@@ -47876,8 +47912,8 @@
       "id": "usdmxn",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 19.9578
+        "date": "2026-12-29",
+        "value": 19.8971
       },
       "license": "ECB reuse with attribution",
       "license_url": "https://www.ecb.europa.eu/services/using-our-site/disclaimer/html/index.en.html",
@@ -52999,6 +53035,10 @@
         {
           "date": "2026-12-28",
           "value": 19.9578
+        },
+        {
+          "date": "2026-12-29",
+          "value": 19.8971
         }
       ],
       "provider": "fx",
@@ -53008,7 +53048,7 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/MXN",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-29T20:08:18.596968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "MXN",
       "update_type": "daily_reference",
