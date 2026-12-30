@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:08:18.596968+00:00",
+  "generated_at": "2026-12-30T06:47:54.939968+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -1534,10 +1534,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/BRL",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 5.6466
-        },
         {
           "date": "2021-12-30",
           "value": 5.6233
@@ -6662,12 +6658,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/BRL",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "BRL",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -6688,10 +6684,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "EUR/BRL",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 6.3824
-        },
         {
           "date": "2021-12-30",
           "value": 6.3734
@@ -11816,12 +11808,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "EUR/BRL",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "BRL",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -11842,10 +11834,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "EUR/USD",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 1.1303
-        },
         {
           "date": "2021-12-30",
           "value": 1.1334
@@ -16970,12 +16958,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "EUR/USD",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -16996,10 +16984,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "GBP/USD",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 1.3438
-        },
         {
           "date": "2021-12-30",
           "value": 1.3504
@@ -22124,12 +22108,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "GBP/USD",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -22150,10 +22134,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/JPY",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 114.99
-        },
         {
           "date": "2021-12-30",
           "value": 115.09
@@ -27278,12 +27258,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/JPY",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "JPY",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -27304,10 +27284,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/CNY",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 6.3695
-        },
         {
           "date": "2021-12-30",
           "value": 6.3729
@@ -32432,12 +32408,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CNY",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CNY",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -32458,10 +32434,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/CHF",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 0.91834
-        },
         {
           "date": "2021-12-30",
           "value": 0.91433
@@ -37586,12 +37558,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CHF",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CHF",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -37612,10 +37584,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "AUD/USD",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 0.72279
-        },
         {
           "date": "2021-12-30",
           "value": 0.72682
@@ -42740,12 +42708,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "AUD/USD",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "USD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -42766,10 +42734,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/CAD",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 1.2816
-        },
         {
           "date": "2021-12-30",
           "value": 1.2777
@@ -47894,12 +47858,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/CAD",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "CAD",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -47920,10 +47884,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "USD/MXN",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 20.574
-        },
         {
           "date": "2021-12-30",
           "value": 20.507
@@ -53048,12 +53008,12 @@
       "source_url": "https://frankfurter.dev/",
       "status": "ok",
       "symbol": "USD/MXN",
-      "synced_at": "2026-12-29T20:08:18.596968+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "MXN",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -53318,7 +53278,7 @@
       "id": "selic",
       "instrument": "Meta Selic",
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "value": 13.75
       },
       "license": "ODbL-1.0",
@@ -53326,14 +53286,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Selic meta",
       "points": [
-        {
-          "date": "2021-12-28",
-          "value": 9.25
-        },
-        {
-          "date": "2021-12-29",
-          "value": 9.25
-        },
         {
           "date": "2021-12-30",
           "value": 9.25
@@ -60633,6 +60585,14 @@
         {
           "date": "2026-12-28",
           "value": 13.75
+        },
+        {
+          "date": "2026-12-29",
+          "value": 13.75
+        },
+        {
+          "date": "2026-12-30",
+          "value": 13.75
         }
       ],
       "provider": "bcb",
@@ -60642,12 +60602,12 @@
       "source_url": "https://dadosabertos.bcb.gov.br/",
       "status": "ok",
       "symbol": "432",
-      "synced_at": "2026-12-28T22:41:20.171607+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-12-28",
-      "window_start": "2021-12-28"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -60688,7 +60648,7 @@
       "id": "ecb",
       "instrument": "Taxa da facilidade permanente de depósito",
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "value": 2.75
       },
       "license": "ECB reuse with attribution",
@@ -101592,6 +101552,14 @@
         {
           "date": "2026-12-28",
           "value": 2.75
+        },
+        {
+          "date": "2026-12-29",
+          "value": 2.75
+        },
+        {
+          "date": "2026-12-30",
+          "value": 2.75
         }
       ],
       "provider": "ecb",
@@ -101601,11 +101569,11 @@
       "source_url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV",
       "status": "ok",
       "symbol": "FM.D.U2.EUR.4F.KR.DFR.LEV",
-      "synced_at": "2026-12-28T22:41:20.171607+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "% a.a.",
       "update_type": "daily_reference",
-      "window_end": "2026-12-28",
+      "window_end": "2026-12-30",
       "window_start": "1999-01-01"
     },
     {
@@ -101703,7 +101671,7 @@
       "id": "boc",
       "instrument": "Target for the overnight rate",
       "latest": {
-        "date": "2026-12-23",
+        "date": "2026-12-28",
         "value": 2.75
       },
       "license": "Bank of Canada reproduction terms",
@@ -101711,10 +101679,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Bank of Canada",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 0.25
-        },
         {
           "date": "2021-12-30",
           "value": 0.25
@@ -106874,6 +106838,18 @@
         {
           "date": "2026-12-23",
           "value": 2.75
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.75
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2.75
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.75
         }
       ],
       "provider": "boc",
@@ -106883,12 +106859,12 @@
       "source_url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
       "status": "ok",
       "symbol": "V39079",
-      "synced_at": "2026-12-25T06:25:06.825229+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-25",
-      "window_start": "2021-12-25"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -112193,7 +112169,7 @@
       "id": "yield-Estados Unidos-2",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "value": 4.85
       },
       "license": "US government data; attribution",
@@ -112201,10 +112177,6 @@
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Estados Unidos · 2 anos",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 0.75
-        },
         {
           "date": "2021-12-30",
           "value": 0.73
@@ -117192,6 +117164,10 @@
         {
           "date": "2026-12-28",
           "value": 4.85
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4.85
         }
       ],
       "provider": "treasury",
@@ -117201,12 +117177,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_2YEAR",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -117219,18 +117195,14 @@
       "id": "yield-Estados Unidos-5",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 4.87
+        "date": "2026-12-29",
+        "value": 4.89
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Estados Unidos · 5 anos",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 1.29
-        },
         {
           "date": "2021-12-30",
           "value": 1.27
@@ -122218,6 +122190,10 @@
         {
           "date": "2026-12-28",
           "value": 4.87
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4.89
         }
       ],
       "provider": "treasury",
@@ -122227,12 +122203,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_5YEAR",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -122245,18 +122221,14 @@
       "id": "yield-Estados Unidos-10",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 5.04
+        "date": "2026-12-29",
+        "value": 5.07
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Estados Unidos · 10 anos",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 1.55
-        },
         {
           "date": "2021-12-30",
           "value": 1.52
@@ -127244,6 +127216,10 @@
         {
           "date": "2026-12-28",
           "value": 5.04
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5.07
         }
       ],
       "provider": "treasury",
@@ -127253,12 +127229,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_10YEAR",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
@@ -127271,18 +127247,14 @@
       "id": "yield-Estados Unidos-30",
       "instrument": "",
       "latest": {
-        "date": "2026-12-28",
-        "value": 5.44
+        "date": "2026-12-29",
+        "value": 5.46
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "message": "Referência publicada; não é preço em tempo real.",
       "name": "Estados Unidos · 30 anos",
       "points": [
-        {
-          "date": "2021-12-29",
-          "value": 1.96
-        },
         {
           "date": "2021-12-30",
           "value": 1.93
@@ -132270,6 +132242,10 @@
         {
           "date": "2026-12-28",
           "value": 5.44
+        },
+        {
+          "date": "2026-12-29",
+          "value": 5.46
         }
       ],
       "provider": "treasury",
@@ -132279,12 +132255,12 @@
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
       "status": "ok",
       "symbol": "BC_30YEAR",
-      "synced_at": "2026-12-29T07:22:44.423347+00:00",
+      "synced_at": "2026-12-30T06:47:54.939968+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
       "unit": "%",
       "update_type": "daily_reference",
-      "window_end": "2026-12-29",
-      "window_start": "2021-12-29"
+      "window_end": "2026-12-30",
+      "window_start": "2021-12-30"
     },
     {
       "attribution": "Fonte indicada por série; New Era Labs não é endossado pelos provedores.",
