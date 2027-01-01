@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:58:18.917606+00:00",
+  "generated_at": "2027-01-01T07:13:16.005665+00:00",
   "note": "Dados reais de fontes identificadas; atualização periódica, sem garantia de tempo real. Licenças independentes por série.",
   "schema_version": 1,
   "series": [
@@ -112222,7 +112222,7 @@
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "Estados Unidos · 2 anos",
       "points": [
         {
@@ -117223,11 +117223,11 @@
         }
       ],
       "provider": "treasury",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Treasury nominal par yield curve (CMT)",
       "source": "US Treasury · Daily Par Yield Curve",
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "status": "ok",
+      "status": "stale",
       "symbol": "BC_2YEAR",
       "synced_at": "2026-12-31T19:58:18.917606+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -117252,7 +117252,7 @@
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "Estados Unidos · 5 anos",
       "points": [
         {
@@ -122253,11 +122253,11 @@
         }
       ],
       "provider": "treasury",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Treasury nominal par yield curve (CMT)",
       "source": "US Treasury · Daily Par Yield Curve",
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "status": "ok",
+      "status": "stale",
       "symbol": "BC_5YEAR",
       "synced_at": "2026-12-31T19:58:18.917606+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -122282,7 +122282,7 @@
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "Estados Unidos · 10 anos",
       "points": [
         {
@@ -127283,11 +127283,11 @@
         }
       ],
       "provider": "treasury",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Treasury nominal par yield curve (CMT)",
       "source": "US Treasury · Daily Par Yield Curve",
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "status": "ok",
+      "status": "stale",
       "symbol": "BC_10YEAR",
       "synced_at": "2026-12-31T19:58:18.917606+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
@@ -127312,7 +127312,7 @@
       },
       "license": "US government data; attribution",
       "license_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "message": "Referência publicada; não é preço em tempo real.",
+      "message": "Último histórico válido preservado após falha da fonte.",
       "name": "Estados Unidos · 30 anos",
       "points": [
         {
@@ -132313,11 +132313,11 @@
         }
       ],
       "provider": "treasury",
-      "reason": "available",
+      "reason": "cached_after_failure",
       "reference": "Treasury nominal par yield curve (CMT)",
       "source": "US Treasury · Daily Par Yield Curve",
       "source_url": "https://home.treasury.gov/treasury-daily-interest-rate-xml-feed",
-      "status": "ok",
+      "status": "stale",
       "symbol": "BC_30YEAR",
       "synced_at": "2026-12-31T19:58:18.917606+00:00",
       "transformations": "Datas normalizadas; recortes sem interpolação; comparações calculadas na interface.",
